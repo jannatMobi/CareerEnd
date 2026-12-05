@@ -1,0 +1,15 @@
+{
+  "name": "careerbridge-ai",
+  "version": "1.0.0",
+  "description": "CareerBridge AI student career guidance project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check backend/careerDiscovery.js && node --check backend/careerRecommendation.js && node --check public/app.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mysql2": "^3.14.1"
+  }
+}
